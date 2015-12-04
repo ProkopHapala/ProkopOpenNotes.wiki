@@ -1,7 +1,7 @@
 # price generating models
 see also here http://prokopiny.shoutwiki.com/wiki/Price_generating_model
 
-#$ price in command driven economy
+# price in command driven economy
 
 Price depend on supply of comodity:
 ` price = supply_price_function( supply ) `
