@@ -15,6 +15,8 @@ the `supply_price_function` should have following properties:
 such functions can be:
 
 1. fractional /  Lorenzian like:
+
  ` max_price / ( 1 + stiffness*(supply**power) ) `
-1. expoenential / Gaussian like: 
+
+2. expoenential / Gaussian like: 
 ` max_price * exp( -stiffness*(supply**power) ) `
