@@ -1,3 +1,16 @@
+# Practical
+
+## Computer & Web
+* try to use *pocket bookmars* https://getpocket.com/a/queue/
+* note making system
+  * google keep https://keep.google.com/
+  * maybe use git hub wiki instead ?
+* Wiki
+  * shoutwiki http://prokopiny.shoutwiki.com/wiki/Main_Page
+  * wikidot http://prokopiny.wikidot.com/
+  * github wiki https://github.com/ProkopHapala/ProkopOpenNotes/wiki
+
+
 # Dev
 
 * **Document Browser**
