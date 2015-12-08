@@ -1,4 +1,8 @@
 
+
+# My work
+* Presentation High-Power Nuclear Rockets https://www.dropbox.com/s/0blhgqw87sjakdp/High_Power_Nuclear_Rockets_15.pdf?dl=0
+
 # Sources
 * Project Rho realistic designs http://www.projectrho.com/public_html/rocket/realdesigns.php
 * Nuclear weapons FAQ http://nuclearweaponarchive.org/Nwfaq/Nfaq0.html
