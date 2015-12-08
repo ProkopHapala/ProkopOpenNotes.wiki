@@ -1,7 +1,7 @@
 # Numerics
 * Numerical recipies in Java http://www.physics.unlv.edu/~pang/cp2_j.html
 
-# ( Visual ) Art
+# Art ( Visual )
 
 ### Algoritmic art
 * complexification http://www.complexification.net/gallery/
