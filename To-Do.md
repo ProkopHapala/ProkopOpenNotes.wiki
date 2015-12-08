@@ -10,9 +10,9 @@
      * keeps track of some **database**
 
 # Other Projects
-* GameOfAnts
+* **Game Of Ants**
   * pain concept art and background screens
-* Speed of Life 
+* **Speed of Life** 
   * How many organism can live in star and how fast would be their evolution? => Estimate effective size of star in debye lengh  
 
 
