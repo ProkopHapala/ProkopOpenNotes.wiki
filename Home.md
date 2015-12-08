@@ -4,7 +4,3 @@
 * [[Topics]]
 
 # Other
-
-### Game models
-
-[[ Game economy ]]
