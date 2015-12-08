@@ -10,6 +10,6 @@
 
 # Data Tables
 * Properties of elements
-  * Phttp://environmentalchemistry.com/yogi/periodic/
+  * http://environmentalchemistry.com/yogi/periodic/
 * X-ray attenuation
   * http://physics.nist.gov/PhysRefData/XrayMassCoef/tab3.html
