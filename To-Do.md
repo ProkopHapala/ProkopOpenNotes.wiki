@@ -1,3 +1,21 @@
+
+# Dev
+
+* **Document Browser**
+  * probably use **Java**
+  * **Thumbnails** for **images** ( .jpg, .png ), plain **text** ( .txt, .py, .cpp ... ) , **PDFs**
+    * Java PDF render http://stackoverflow.com/questions/4983730/java-pdf-renderer
+  * **Synchronization** functions
+     * can find **duplicates** and automatically make links
+     * keeps track of some **database**
+
+# Other Projects
+* GameOfAnts
+  * pain concept art and background screens
+* Speed of Life 
+  * How many organism can live in star and how fast would be their evolution? => Estimate effective size of star in debye lengh  
+
+
 # Practical
 
 ## Computer & Web
@@ -11,12 +29,4 @@
   * github wiki https://github.com/ProkopHapala/ProkopOpenNotes/wiki
 
 
-# Dev
 
-* **Document Browser**
-  * probably use **Java**
-  * **Thumbnails** for **images** ( .jpg, .png ), plain **text** ( .txt, .py, .cpp ... ) , **PDFs**
-    * Java PDF render http://stackoverflow.com/questions/4983730/java-pdf-renderer
-  * **Synchronization** functions
-     * can find **duplicates** and automatically make links
-     * keeps track of some **database**
