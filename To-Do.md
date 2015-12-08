@@ -1,6 +1,6 @@
 # Dev
 
-* Document Browser
+* **Document Browser**
   * probably use **Java**
   * **Thumbnails** for **images** ( .jpg, .png ), plain **text** ( .txt,.py,.cpp ... ) , **PDFs**
   * **Synchronization** functions
