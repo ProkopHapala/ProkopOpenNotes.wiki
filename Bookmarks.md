@@ -16,5 +16,5 @@
 
 # Dev
 ### Preformance 
-* Python - use map, reduce, list comprehension, generator expression
+* Python - use map(), reduce(), filter(), list comprehension, generator expression (yield)
   * https://wiki.python.org/moin/PythonSpeed/PerformanceTips
