@@ -13,3 +13,8 @@
   * http://environmentalchemistry.com/yogi/periodic/
 * X-ray attenuation
   * http://physics.nist.gov/PhysRefData/XrayMassCoef/tab3.html
+
+# Dev
+### Preformance 
+* Python - use map, reduce, list comprehension, generator expression
+  * https://wiki.python.org/moin/PythonSpeed/PerformanceTips
