@@ -18,3 +18,10 @@
 ### Preformance 
 * Python - use map(), reduce(), filter(), list comprehension, generator expression (yield)
   * https://wiki.python.org/moin/PythonSpeed/PerformanceTips
+
+
+# World
+
+# History
+* wikipedia project of time-slider maps chronas.org
+
