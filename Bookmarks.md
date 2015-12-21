@@ -25,3 +25,7 @@
 # History
 * wikipedia project of time-slider maps chronas.org
 
+# Games
+* Civ5
+  * diplomacy - penalty table http://www.carlsguides.com/strategy/civilization5/diplomacy.php
+
