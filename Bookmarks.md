@@ -18,6 +18,9 @@
 ### Preformance 
 * Python - use map(), reduce(), filter(), list comprehension, generator expression (yield)
   * https://wiki.python.org/moin/PythonSpeed/PerformanceTips
+### Debuging
+* Segmentation Fault
+  * http://www.cprogramming.com/debugging/segfaults.html
 
 
 # World
