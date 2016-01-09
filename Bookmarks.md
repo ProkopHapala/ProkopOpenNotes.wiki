@@ -19,6 +19,8 @@
 ### Preformance 
 * Python - use map(), reduce(), filter(), list comprehension, generator expression (yield)
   * https://wiki.python.org/moin/PythonSpeed/PerformanceTips
+* C++ - Sandard template library
+  * Do not waste time with STL vectors - http://lemire.me/blog/2012/06/20/do-not-waste-time-with-stl-vectors/
 
 ### Debuging
 * Segmentation Fault
