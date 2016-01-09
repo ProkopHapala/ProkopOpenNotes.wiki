@@ -16,6 +16,11 @@
 
 # Dev
 
+### Geometry, Physics, Graphics
+* Spatial Database
+   * Dynamic Tree, Nathanael Presson's btDbvt http://gamedev.stackexchange.com/questions/15126/2d-spatial-partitioning-alternatives-to-spatial-hashes-and-quadtrees
+
+
 ### Preformance 
 * Python - use map(), reduce(), filter(), list comprehension, generator expression (yield)
   * https://wiki.python.org/moin/PythonSpeed/PerformanceTips
