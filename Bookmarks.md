@@ -19,6 +19,10 @@
 ### Geometry, Physics, Graphics
 * Spatial Database
    * Dynamic Tree, Nathanael Presson's btDbvt http://gamedev.stackexchange.com/questions/15126/2d-spatial-partitioning-alternatives-to-spatial-hashes-and-quadtrees
+* Baricentric coordinates - http://www.scratchapixel.com/lessons/3d-basic-rendering/ray-tracing-rendering-a-triangle/barycentric-coordinates
+* Voronoi, Delaunay triangulation, 
+  * Fortunes Algorithm - http://blog.ivank.net/fortunes-algorithm-and-implementation.html
+
 
 
 ### Preformance 
