@@ -16,6 +16,9 @@
 
 # Dev
 
+### C++
+ * Type Erasure https://akrzemi1.wordpress.com/2013/11/18/type-erasure-part-i/
+
 ### Geometry, Physics, Graphics
 * Spatial Database
    * Dynamic Tree, Nathanael Presson's btDbvt http://gamedev.stackexchange.com/questions/15126/2d-spatial-partitioning-alternatives-to-spatial-hashes-and-quadtrees
