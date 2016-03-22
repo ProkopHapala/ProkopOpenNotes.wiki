@@ -1,5 +1,10 @@
 ### Data-structure to store sparse high-dimensional data
+high-dimansional data can be best stored in hash-map, this however make it difficult for interpolation (local neighborhood it too high). Therefore it is most easy, when global search is done by discrete steps rather then continuous. E.g. in case of cubic grid we can take just face-ajacent sides as nighbors, which is just 2N instead of 3^N in case of all neighbors.
 
+##### Store rotation
+If we want to use sampling on dicrete uniform grid, we have to find such a grid for description of rotations. This is not rivial, since most used ways how to describe rotation in 3D ( Euler angles, Quaternions ) sample surface of sphere in very non-uniform and non-isotorpic manner. Instead we should use sampling of cube by uniform mesh derived from simple sollids. Most simple is Cube-derived mesh ( which has square haces ), most unifrom is icosahedron derived mesh (which has however triangular faces). Interesting compromise could be Rhombic-Dodecahedorn. This mesch is used to store leading vector of rotation matrix (a). 
+
+It remains to sample rotation phi around this leading vector. This coubl be difficult because definition of origin of the angular axis can be tricky. Question is how to define it in such a way that is changes continuously between all neighboring direction of axis (a) as it sample the solid-derived-mesh 
 
 ### Checking if two structures are the same
 
